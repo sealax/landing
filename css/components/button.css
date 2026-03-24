@@ -1,0 +1,14 @@
+.button {
+  text-decoration: none;
+  background-color: rgb(106,213,139);
+  color: white;
+  padding: 15px 25px;
+  border-radius: 50px;
+  font-weight: bold;
+  margin: 10px;
+  display: inline-block;
+}
+
+.btn-treehouse:hover {
+  background-color: rgba(106,213,139, 0.6);
+}
